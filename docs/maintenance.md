@@ -20,7 +20,7 @@ The sync and test scripts need Python 3.9 or later.
 
 1. Set the same version in `SKILL.md`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` and `CHANGELOG.md`.
 2. Merge into `main`.
-3. Push a tag such as `v1.0.0`. The release workflow builds and attaches the zip file.
+3. Push a tag such as `v1.0.0`, or create a release on GitHub with that new tag. The release workflow builds and attaches the zip file.
 
 ## Roll back
 
