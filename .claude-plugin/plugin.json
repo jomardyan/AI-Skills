@@ -1,0 +1,13 @@
+{
+  "name": "universal-skill",
+  "version": "1.0.0",
+  "description": "One skill for idea refinement, design brainstorming, UI design, React performance, SEO audits, technical writing and UI prompt enhancement.",
+  "author": {
+    "name": "jomardyan",
+    "url": "https://github.com/jomardyan"
+  },
+  "homepage": "https://github.com/jomardyan/AI-Skills",
+  "repository": "https://github.com/jomardyan/AI-Skills",
+  "license": "Apache-2.0",
+  "keywords": ["brainstorming", "design", "react", "seo", "technical-writing", "prompting"]
+}

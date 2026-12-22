@@ -1,0 +1,3 @@
+* text=auto eol=lf
+skills/universal-skill/modules/** -text
+skills/universal-skill/licenses/** -text

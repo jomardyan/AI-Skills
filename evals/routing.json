@@ -1,0 +1,17 @@
+[
+  {"prompt": "Help me refine this idea, an app that swaps houseplants between neighbours", "modules": ["idea-refine"]},
+  {"prompt": "Ideate on ways to cut onboarding time for new analysts", "modules": ["idea-refine"]},
+  {"prompt": "I want to add team workspaces to our product but I have not decided how permissions work. Let's brainstorm before any code", "modules": ["brainstorming"]},
+  {"prompt": "Design a landing page for a ceramics studio that does not look like a template. Plain HTML and CSS", "modules": ["frontend-design"]},
+  {"prompt": "Build a distinctive pricing page in Next.js", "modules": ["frontend-design", "react-best-practices"]},
+  {"prompt": "This React list re-renders on every keystroke. Review it and fix the performance", "modules": ["react-best-practices"]},
+  {"prompt": "Our organic traffic dropped 40 percent after the site migration. Find out why", "modules": ["seo-audit"]},
+  {"prompt": "Write a runbook for rotating the database credentials", "modules": ["technical-writing"]},
+  {"prompt": "Improve this prompt for Stitch, make me a login screen", "modules": ["enhance-prompt", "frontend-design"]},
+  {"prompt": "Fix the typo in the README title", "modules": []},
+  {"prompt": "Stress-test my plan to move the whole team to a four day week", "modules": ["idea-refine"]},
+  {"prompt": "Add a dark mode toggle to the settings page of our React app", "modules": ["react-best-practices"]},
+  {"prompt": "Draft a blog post announcing our new feature", "modules": []},
+  {"prompt": "Write a commit message for these changes", "modules": []},
+  {"prompt": "Rename the variable userList to users in this function", "modules": []}
+]

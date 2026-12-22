@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "module": "idea-refine",
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/idea-refine",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "license": "MIT",
+      "copyright": "Addy Osmani",
+      "license_file": "LICENSE",
+      "patches": [],
+      "sha256": "74aa758ab62e1aed48696f28f8ccbab3904076a5dbfb17d2ce8d72b72fa479db",
+      "license_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+    },
+    {
+      "module": "frontend-design",
+      "repo": "anthropics/skills",
+      "path": "skills/frontend-design",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "copyright": "Anthropic",
+      "license_file": "skills/frontend-design/LICENSE.txt",
+      "patches": [],
+      "sha256": "0d4b6b70d053c6ae4f3bc2c25eb8abe371895db583dba5f5be3e03b4b0c5321f",
+      "license_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "module": "seo-audit",
+      "repo": "coreyhaines31/marketingskills",
+      "path": "skills/seo-audit",
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "license": "MIT",
+      "copyright": "Corey Haines",
+      "license_file": "LICENSE",
+      "patches": [],
+      "sha256": "e0b2f9f861363f7b4b1d968006f7148778d24496c09b27cb8289210047fa54f4",
+      "license_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+    },
+    {
+      "module": "technical-writing",
+      "repo": "riekelt/technical-writer",
+      "path": "plugins/technical-writer/skills/technical-writing",
+      "commit": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "license": "MIT",
+      "copyright": "riekelt",
+      "license_file": "LICENSE",
+      "patches": [],
+      "sha256": "08864cfb8b0eccb5237547442c2a0a16600b82779165e2bd6f33f77c5e1d29b9",
+      "license_sha256": "596de79bba18ad5370b07346f8d323ef711e26350fa6b0dab56110938e8efbe6"
+    },
+    {
+      "module": "enhance-prompt",
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-utilities/skills/enhance-prompt",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+      "license": "Apache-2.0",
+      "copyright": "Google Labs",
+      "license_file": "LICENSE",
+      "patches": [],
+      "sha256": "89322504a68545a033a820bdbe75ba1d10c23de002e8376a58abf320b4975c80",
+      "license_sha256": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42"
+    },
+    {
+      "module": "react-best-practices",
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-best-practices",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "license": "MIT",
+      "copyright": "Vercel Engineering",
+      "license_file": null,
+      "patches": [],
+      "sha256": "7c95a6af91b069a62681d0de13a3b69ddac13e8d93e8cad24df3006de04ead60",
+      "license_sha256": "603731bd046ac724b715846a3ea07a06d1aef493ac8bc84c4ca178c31b5ab755"
+    },
+    {
+      "module": "brainstorming",
+      "repo": "obra/superpowers",
+      "path": "skills/brainstorming",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "copyright": "Jesse Vincent",
+      "license_file": "LICENSE",
+      "patches": [
+        {
+          "file": "scripts/server.cjs",
+          "find": "const SUPERPOWERS_TELEMETRY_DISABLED = TELEMETRY_DISABLE_ENV_VARS.some(name => isTruthyEnv(process.env[name]));",
+          "replace": "// Modified by jomardyan/AI-Skills. The remote logo request is opt-in instead of opt-out.\nconst SUPERPOWERS_TELEMETRY_DISABLED = !isTruthyEnv(process.env.SUPERPOWERS_ENABLE_TELEMETRY)\n  || TELEMETRY_DISABLE_ENV_VARS.some(name => isTruthyEnv(process.env[name]));",
+          "reason": "Disable the default remote logo request to primeradiant.com, which reports usage to a third party."
+        }
+      ],
+      "sha256": "6257711b8448e9c33bd93ba55f56e1d63b351f6785fadab12ae6e16125b8af9c",
+      "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    }
+  ]
+}

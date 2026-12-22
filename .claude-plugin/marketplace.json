@@ -1,0 +1,16 @@
+{
+  "name": "ai-skills",
+  "description": "Skills published by jomardyan",
+  "owner": {
+    "name": "jomardyan"
+  },
+  "plugins": [
+    {
+      "name": "universal-skill",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "One skill for idea refinement, design brainstorming, UI design, React performance, SEO audits, technical writing and UI prompt enhancement.",
+      "category": "productivity"
+    }
+  ]
+}
