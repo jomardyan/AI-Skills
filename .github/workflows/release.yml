@@ -30,4 +30,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
-        run: gh release create "$TAG" dist/universal-skill.zip --title "$TAG" --notes "See CHANGELOG.md"
+        run: |
+          # A release created on the GitHub page already exists when this job starts.
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/universal-skill.zip --clobber
+          else
+            gh release create "$TAG" dist/universal-skill.zip --title "$TAG" --notes "See CHANGELOG.md"
+          fi
